@@ -1,4 +1,4 @@
-name: Update stats
+name: .github/workflows/stats.yml
 on:
   push:
     branches: [main]
